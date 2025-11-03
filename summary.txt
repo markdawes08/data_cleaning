@@ -1,0 +1,12 @@
+Project Summary
+
+Cleaned a 5,000×16 housing dataset as a first-pass EDA task. I standardized key column names (MLS→mls, HOA→hoa, sqrt_ft→sqft), reviewed missingness, and ensured consistency. Because square footage is a key variable, the 56 rows missing were dropped. Small numeric gaps (such as in 'garage') were filled using median values, while text gaps (like 'kitchen_features', 'floor_covering', and 'hoa') were filled with 'unknown'. Each imputed column received a was_missing__* indicator so modeling could capture patterns of missingness. I confirmed data consistency, verified 0 duplicates, and produced a clean dataset ready for modeling.
+
+Key actions & technologies
+- Used Python, pandas, NumPy, and matplotlib
+- Standardized important column names (MLS→mls, HOA→hoa, sqrt_ft→sqft)
+- Dropped 56 rows with missing square footage (critical variable)
+- Filled numeric gaps with medians and text gaps with 'unknown'
+- Added was_missing__* flags to preserve missingness signal
+- Checked overall structure and consistency after cleaning
+- Delivered clean CSV, PowerPoint, and PDF summary for modeling team
